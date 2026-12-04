@@ -62,7 +62,7 @@
       }
     },
     {
-      "name": "HUB池袋東口店",
+      "name": "HUB西武新宿駅前店",
       "status": {
         "TR メタリック缶バッジ（全6種）単品": "販売前",
         "TR メタリック缶バッジ（全6種）BOX": "販売前",
@@ -94,7 +94,7 @@
       }
     },
     {
-      "name": "HUB名古屋栄錦通り店",
+      "name": "HUB名駅四丁目店",
       "status": {
         "TR メタリック缶バッジ（全6種）単品": "販売前",
         "TR メタリック缶バッジ（全6種）BOX": "販売前",
@@ -158,6 +158,6 @@
       }
     }
   ],
-  "lastUpdated": "2026/12/04 17:21",
+  "lastUpdated": "2026/12/04 17:24",
   "backUrl": "https://www.pub-hub.com/index.php/Jormungand"
 }
